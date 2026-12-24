@@ -1,0 +1,2 @@
+import {defineConfig} from 'vite';import react from '@vitejs/plugin-react';import tw from '@tailwindcss/vite';import path from 'path';const r=p=>path.resolve(import.meta.dirname,p);
+export default defineConfig({base:'./',plugins:[react(),tw()],resolve:{alias:[{find:/^cn$/,replacement:r('src/lib/utils.ts')},{find:/^@\/registry\/new-york-v4\/ui/,replacement:r('src/components/ui')},{find:'@',replacement:r('src')}]},build:{chunkSizeWarningLimit:4000}});
