@@ -18,7 +18,7 @@ Eleven projects across voice AI, healthcare, executive intelligence, operations 
 | **[Call IQ](#call-iq)** | Multi-tenant AI voice agent platform | [Visit](https://calliqlabs.com/) |
 | **[Klaros AI](#klaros-ai)** | Executive operating system | [Visit](https://meetklaros.com/) |
 | **[Hospital Management System](#hospital-management-system)** | IST Health, for hospitals and clinics | [Visit](https://ist.irisstar.tech/) |
-| **[Aviation Tele Triage](#aviation-tele-triage)** | Clinical workflow platform | [Visit](https://aviation.irisstar.tech/) |
+| **[Aviation Tele Triage](#aviation-tele-triage)** | Clinical workflow platform | [Visit](https://aviationtriage.irisstar.tech/) |
 | **[Halla AI](#halla-ai)** | AI product initiative for the Middle East | [Visit](https://hallaai.com/) |
 | **[GCO](#gco)** | Global Conversation Operations | [Visit](https://globalconversationoperations.com/) |
 | **[MedLuxe Travels](#medluxe-travels)** | Medical travel platform | [Visit](https://medluxetravel.com/) |
@@ -59,7 +59,7 @@ A hospital management platform connecting outpatient, emergency, inpatient, nurs
 
 ### Aviation Tele Triage
 
-**Clinical workflow platform**<br/>Website: [aviation.irisstar.tech](https://aviation.irisstar.tech/)
+**Clinical workflow platform**<br/>Website: [aviationtriage.irisstar.tech](https://aviationtriage.irisstar.tech/)
 
 An aviation-focused tele-triage application deployed on Google Cloud Run. It includes authenticated API workflows for governance, queue management, clinical handoff and incident handling, alongside runtime configuration and security verification.
 
