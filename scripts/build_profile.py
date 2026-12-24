@@ -8,7 +8,7 @@ Run:
     python scripts/build_profile.py <path to that node_modules>
 
 The page is a stack of light panels with no gaps, drawn at true size: 846px wide on
-desktop, with separate 340px artwork for phones. Text is drawn as outlines so it
+desktop, with separate 340px artwork for phones and tablets. Text is drawn as outlines so it
 looks the same everywhere; the full CV is repeated as real text at the end.
 """
 import io, math, os, random, re, shutil, sys
@@ -61,7 +61,7 @@ def mix(a, b, t):
 class Svg:
     def __init__(s, w, h, title, bg=WHITE):
         s.w, s.h, s.title, s.b, s.g, s.defs, s.css, s.n = w, h, title, [], {}, [], [], 0
-        if bg: s.add(f'<rect width="{w}" height="{h}" fill="{bg}"/>')
+        if bg: s.add(f'<rect x="-3" y="-3" width="{w+6}" height="{h+6}" fill="{bg}"/>')
     def add(s, x): s.b.append(x)
     def uid(s): s.n += 1; return f"u{s.n}"
     def t(s, t, x, y, size, k=400, fill=INK, anchor="start", room=None, track=None):
@@ -111,7 +111,7 @@ class Svg:
         p = os.path.join(OUT, name); os.makedirs(os.path.dirname(p), exist_ok=True); t = escape(s.title, quote=True)
         css = f'<style>{"".join(s.css)}@media (prefers-reduced-motion:reduce){{.mo{{animation:none!important}}.hide{{display:none}}}}</style>' if s.css else ""
         w = f"{s.w:.2f}".rstrip("0").rstrip("."); h = f"{s.h:.2f}".rstrip("0").rstrip(".")
-        open(p, "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{t}"><title>{t}</title>{css}<defs>{"".join(s.defs)}</defs>\n' + "\n".join(s.b) + "\n</svg>\n")
+        open(p, "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" preserveAspectRatio="none" role="img" aria-label="{t}"><title>{t}</title>{css}<defs>{"".join(s.defs)}</defs>\n' + "\n".join(s.b) + "\n</svg>\n")
 LOGO = {"openai": "#0A1222", "claude": "#D97757", "microsoftazure": "#0078D4", "twilio": "#F22F46", "deepgram": "#0BA968", "elevenlabs": "#0A1222", "python": "#3776AB", "fastapi": "#009688", "flask": "#0A1222", "openjdk": "#0A1222", "javascript": "#C9A800", "nodedotjs": "#5FA04E", "react": "#149ECA", "postgresql": "#4169E1", "mysql": "#4479A1", "mongodb": "#47A248", "redis": "#FF4438", "googlecloud": "#4285F4", "amazonwebservices": "#232F3E", "docker": "#2496ED", "kubernetes": "#326CE5", "linux": "#0A1222", "git": "#F05032", "github": "#181717", "githubactions": "#2088FF", "jenkins": "#D24939", "terraform": "#844FBA", "google": "#4285F4", "microsoft": "#0A1222", "ibm": "#0F62FE", "cisco": "#1BA0D7", "linkedin": "#FFFFFF"}
 
 def wave(s, x, y, w, h, n, c=BLUE, seed=.6, live=True):
@@ -497,7 +497,7 @@ both("closing/contact", "Get in touch: email md.sohail.8618@gmail.com about AI e
 def img(name, phone, W, alt):
     src = f'<img src="assets/{name}.svg" width="{W}%" align="top" alt="{escape(alt, quote=True)}">'
     if not phone: return f"<picture>{src}</picture>"
-    p, _, pw = (f"{name}-phone" if phone is True else phone).partition("@"); return f'<picture><source media="(max-width: 767px)" srcset="assets/{p or name}.svg" width="{pw or 100}%">{src}</picture>'
+    p, _, pw = (f"{name}-phone" if phone is True else phone).partition("@"); return f'<picture><source media="(max-width: 1150px)" srcset="assets/{p or name}.svg" width="{pw or 100}%">{src}</picture>'
 html = ""
 for it in PAGE:
     if isinstance(it, str): html += f'<a name="{it}"></a>'; continue
