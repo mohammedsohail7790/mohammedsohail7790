@@ -130,7 +130,7 @@ def silk(s, y0, amp, spread, n, seed=0, fade=True, colors=("#2B59FF", "#1FA2E8",
         while x <= x1:
             u = (x - x0) / (x1 - x0)
             y = y0 + (t - .5) * spread * (.35 + .65 * math.sin(math.pi * (u * 1.1 + .1)) ** 2) + amp * (math.sin(u * 6.4 + t * 1.9 + seed) * .6 + math.sin(u * 11.5 - t * 2.4 + seed) * .3)
-            pts.append(f"{x:.0f} {y:.1f}"); x += 14
+            pts.append(f"{x:.0f} {y:.1f}"); x += 14 if s.w > 400 else 5
         s.add(f'<path stroke="{c}" d="M{"L".join(pts)}"/>')
     s.add("</g>")
 
