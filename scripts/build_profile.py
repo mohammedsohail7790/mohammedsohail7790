@@ -146,7 +146,7 @@ def duo(name, alt, draw, link=None):
     put(name, alt, 50, True, link)
 
 # ================================================================== navigation
-NAV = [("Projects", "#projects", 13, 24), ("Architecture", "#architecture", 16, 30), ("Experience", "#experience", 14.5, 27), ("Skills", "#skills", 10.5, 19)]
+NAV = [("Projects", "#project-showcase", 13, 24), ("Architecture", "#system-architecture", 16, 30), ("Experience", "#work-experience", 14.5, 27), ("Skills", "#skill-set", 10.5, 19)]
 s = Svg(FULL * .46, 60, "Mohammed Sohail"); s.box(PAD, 16, 28, 28, 8, INK, None); s.path(f"M{PAD+7} 33.500V27l3.500 3.500 3.500-3.500v6.500M{PAD+17.500} 33.500v-6.500", WHITE, 1.9); s.t("Mohammed Sohail", PAD + 38, 35.5, 16, 600); s.save("nav/brand.svg"); put("nav/brand", "Mohammed Sohail", 46, "nav/brand-phone")
 s = Svg(PHONE, 60, "Mohammed Sohail"); s.box(4, 16, 28, 28, 8, INK, None); s.path("M11 33.500V27l3.500 3.500 3.500-3.500v6.500M21.500 33.500v-6.500", WHITE, 1.9); s.t("Mohammed Sohail", 42, 35.5, 17, 600); s.save("nav/brand-phone.svg")
 for t, u, w, pw in NAV:
@@ -231,7 +231,7 @@ def section(key, title, text):
     s = Svg(PHONE, 16 + 24 * len(wrap(text, 16, PHONE - 8)), text); s.para(text, 4, 16, 16, 24, PHONE - 8); s.save(f"{key}/intro-phone.svg"); put(f"{key}/intro", text, 50, f"{key}/intro-phone")
 
 # ================================================================== projects
-PAGE.append("projects"); section("projects", "Projects built|for real work", "Eleven projects across voice AI, healthcare, executive intelligence, operations and commerce. The screens are illustrations of each idea.")
+PAGE.append("project-showcase"); section("projects", "Projects built|for real work", "Eleven projects across voice AI, healthcare, executive intelligence, operations and commerce. The screens are illustrations of each idea.")
 def callapp(s, x, y, w, h, side):
     s.win(x, y, w, h, 14); cx = x
     if side:
@@ -344,10 +344,10 @@ for key, name, desc, site, (c1, c2), mock, kind in PROJECTS:
         s.defs.append(f'<clipPath id="v"><path d="M{x+.5} {8+ah:.1f}V26q0-17.500 17.500-17.500h{cw-36}q17.500 0 17.500 17.500V{8+ah:.1f}z"/></clipPath>')
         s.add(f'<g clip-path="url(#v)"><rect width="{W}" height="{8+ah:.1f}" fill="{s.grad(c1, c2)}"/><g transform="translate({x} 8) scale({k:.4f})">'); mock(s); s.add("</g></g>"); y = 8 + ah + 38; s.t(name, x + m, y, 20, 600, room=cw - m * 2)
         y = s.para(desc, x + m, y + 26, 15 if not ph else 15.5, 22.5 if not ph else 23, cw - m * 2); s.link(site or "See the architecture", x + m, 378 if not ph else y + 14, 14.5 if not ph else 15, icon="arrow-up-right" if site else "arrow-down"); s.save(f)
-    duo(f"projects/{key}", f"{name}, {kind}. " + (f"Visit {site}" if site else "See the architecture"), card, f"https://{site}/" if site else "#architecture")
+    duo(f"projects/{key}", f"{name}, {kind}. " + (f"Visit {site}" if site else "See the architecture"), card, f"https://{site}/" if site else "#system-architecture")
 
 # ================================================================== architecture
-PAGE.append("architecture"); section("architecture", "Architecture you|can follow", "How each system fits together, from the first input to the final action, with the services and controls behind it.")
+PAGE.append("system-architecture"); section("architecture", "Architecture you|can follow", "How each system fits together, from the first input to the final action, with the services and controls behind it.")
 def arch(key, title, sub, layers, alt):
     def draw(W, f):
         ph = W == PHONE; x0 = PAD if not ph else 2; inner = W - x0 * 2; lab = 122 if not ph else 0; m = 34 if not ph else 24; plan = []; y = 112 if not ph else 100 + 19 * (len(wrap(sub, 14, inner - m * 2)) - 1)
@@ -417,7 +417,7 @@ def flows(W, f):
 both("architecture/more", "Workflows. " + " ".join(f"{n}: {t.replace('|', ', ')}." for n, t in FLOWS), flows)
 
 # ================================================================== experience
-PAGE.append("experience"); section("experience", "Experience", "From infrastructure and production support to senior AI engineering, across the UAE and India.")
+PAGE.append("work-experience"); section("experience", "Experience", "From infrastructure and production support to senior AI engineering, across the UAE and India.")
 ROLES = [
     ("irisstar", "Oct 2026 – Present", "Irisstar Technologies L.L.C-FZ", "Dubai, UAE", "Senior Artificial Intelligence Engineer", ["Build LLM-powered features and business-process automation on Python backends and REST APIs", "Contribute to solution architecture for security, scale and reliability", "Engineer prompts, context and orchestration, and evaluate outputs"]),
     ("call-iq", "Mar 2026 – Sep 2026", "Call IQ Labs", "UAE / Remote", "Artificial Intelligence Engineer", ["Architected and developed a multi-tenant AI voice receptionist", "Engineered real-time voice pipelines over WebSocket audio", "Built post-call extraction, CRM workflows and human handoff"]),
@@ -440,7 +440,7 @@ for i, (key, when, org, place, role, pts) in enumerate(ROLES):
     duo(f"experience/{key}-company", f"{when}, {org}, {place}", org_side); duo(f"experience/{key}-role", f"{role}. " + ". ".join(pts), role_side)
 
 # ================================================================== skills
-PAGE.append("skills"); section("skills", "Technical skills", "The full toolkit, from model APIs and voice to cloud, data and security.")
+PAGE.append("skill-set"); section("skills", "Technical skills", "The full toolkit, from model APIs and voice to cloud, data and security.")
 SKILLS = [
     ("ai", "AI, LLM and generative AI", "OpenAI@openai|Anthropic Claude@claude|Azure OpenAI@microsoftazure|Microsoft Azure AI@microsoftazure|Generative AI|LLM application development|Prompt engineering|Context engineering|Structured outputs|Model evaluation|Error analysis"),
     ("agents", "AI agents and orchestration", "AI agents|Agentic systems|Multi-agent systems|Tool/function calling|Workflow orchestration|Task routing|Decision-support workflows|Human-in-the-loop approvals|Business-process automation"),
@@ -468,7 +468,7 @@ for i, (key, title, items) in enumerate(SKILLS):
     duo(f"skills/{key}", f"{title}. The full list is in the text version at the end.", skill)
 
 # ================================================================== education and languages
-PAGE.append("education"); section("education", "Education and|learning", "A computer science degree, followed by learning programmes from AWS, Microsoft, Google, IBM and Cisco.")
+section("education", "Education and|learning", "A computer science degree, followed by learning programmes from AWS, Microsoft, Google, IBM and Cisco.")
 LEARN = [("amazonwebservices", "AWS", "Academy Graduate, Cloud Foundations. Cloud Practitioner Essentials. Foundations / Essentials of Prompt Engineering."), ("microsoft", "Microsoft", "Microsoft Foundry, Generative AI Fundamentals. Azure AI learning modules."), ("google", "Google", "Introduction to Generative AI. Responsible AI."),
          ("ibm", "IBM", "Data Analysis Using Python. Deep Learning Essentials. Python for Data Science. Monitoring / Logging / Alerting."), ("cisco", "Cisco", "Networking Basics.")]
 def edu_h(W): return 74 + sum(len(wrap(t, 14 if W == HALF else 15, W - HP(W)[0] * 2 - 88)) * (20 if W == HALF else 22) + 38 for *_, t in LEARN)
@@ -498,10 +498,10 @@ def img(name, phone, W, alt):
     src = f'<img src="assets/{name}.svg" width="{W}%" align="top" alt="{escape(alt, quote=True)}">'
     if not phone: return f"<picture>{src}</picture>"
     p, _, pw = (f"{name}-phone" if phone is True else phone).partition("@"); return f'<picture><source media="(max-width: 1150px)" srcset="assets/{p or name}.svg" width="{pw or 100}%">{src}</picture>'
-html = ""
+html, mark = "", ""
 for it in PAGE:
-    if isinstance(it, str): html += f'<a name="{it}"></a>'; continue
-    link, name, phone, W, alt = it; i = img(name, phone, W, alt); html += f'<a href="{link}">{i}</a>' if link else i
+    if isinstance(it, str): mark = it; continue
+    link, name, phone, W, alt = it; i = img(name, phone, W, alt); html += f'<a href="{link}">{i}</a>' if link else f'<a name="{mark}">{i}</a>' if mark else i; mark = ""  # the menu target wraps its heading
 text = open(os.path.join(ROOT, "scripts", "cv_text.md")).read().strip()
 open(os.path.join(ROOT, "README.md"), "w").write(f"<p>{html}</p>\n\n<details>\n<summary>Read the full CV as text</summary>\n\n{text}\n\n</details>\n")
 print("OVERFLOW\n  " + "\n  ".join(BAD) if BAD else "all text fits")
