@@ -1,270 +1,149 @@
-<div align="center">
+<p><img src="assets/header.svg" width="100%" alt="Mohammed Sohail, Senior Artificial Intelligence Engineer. Generative AI, agentic systems, voice AI, RAG and automation. Dubai, UAE." /></p>
 
-<img width="100%" src="header.png" alt="Mohammed Sohail — AI Solutions Architect" />
+<p>
+<a href="https://www.linkedin.com/in/mohammed-sohail-000254201"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:md.sohail.8618@gmail.com"><img src="assets/button-email.svg" height="40" alt="Email" /></a>
+</p>
 
-<br/><br/>
+I design and deliver AI applications end to end: LLM-powered features, agentic workflows, real-time voice systems, and the Python backends that keep them running. I'm a Senior Artificial Intelligence Engineer at **Irisstar Technologies** in Dubai. Before that I architected and developed **[Call IQ](https://calliqlabs.com/)**, a multi-tenant AI voice receptionist platform.
 
-<a href="https://www.linkedin.com/in/mohammed-sohail-000254201"><img src="https://img.shields.io/badge/LinkedIn-05060A?style=for-the-badge&logo=linkedin&logoColor=3B82F6" /></a>
-<a href="https://github.com/mohammedsohail7790"><img src="https://img.shields.io/badge/GitHub-05060A?style=for-the-badge&logo=github&logoColor=3B82F6" /></a>
-<a href="mailto:md.sohail.8618@gmail.com"><img src="https://img.shields.io/badge/Email-05060A?style=for-the-badge&logo=gmail&logoColor=3B82F6" /></a>
+My work covers customer engagement, clinical and operational processes, knowledge access, data extraction and business automation, with the emphasis on reliability, maintainability and production readiness.
 
-<br/>
+## Selected work
 
-<a href="#"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=3B82F6&background=00000000&center=true&vCenter=true&width=760&lines=Architecting+production-grade+Generative+AI+systems;Voice+AI+%C2%B7+Multi-Agent+Orchestration+%C2%B7+RAG+%C2%B7+Automation;Turning+frontier+LLM+capability+into+dependable+infrastructure" alt="typing-svg" /></a>
+### [Call IQ](https://calliqlabs.com/): multi-tenant AI voice agent platform
 
-</div>
+An AI voice receptionist that answers inbound calls, qualifies leads, books appointments, detects priority and emergency cases, and turns each conversation into structured data for CRM workflows and analytics.
 
-<br/>
+<p><img src="assets/call-iq-architecture.svg" width="100%" alt="Call IQ architecture. During the call, audio streams over WebSockets from the caller through Twilio telephony, Deepgram speech to text, OpenAI dialogue and ElevenLabs text to speech, then back to the caller as a spoken reply, orchestrated with Vapi. Python and FastAPI services manage call sessions, tenant configuration, business rules and integrations on PostgreSQL, Redis and Docker, with human handoff. After the call, structured extraction captures caller details, service required, issue category, priority, emergency flags, transcript and summary, and feeds CRM workflows and the operations dashboard." /></p>
 
-<table width="100%">
-<tr>
-<td align="center" width="20%"><h3>4+</h3><sub>Years of Experience</sub></td>
-<td align="center" width="20%"><h3>15+</h3><sub>AI Systems Delivered</sub></td>
-<td align="center" width="20%"><h3>20+</h3><sub>Production Deployments</sub></td>
-<td align="center" width="20%"><h3>100K+</h3><sub>Calls Automated</sub></td>
-<td align="center" width="20%"><h3>UAE · US</h3><sub>Client Markets</sub></td>
-</tr>
-</table>
+### [Klaros AI](https://meetklaros.com/): executive operating system
 
-<br/>
+An executive intelligence and business-operations platform that connects organisational knowledge, external information and internal workflows. The engineering includes company-graph architecture, RAG pipelines, evidence extraction, executive reasoning and approval-oriented workflows.
 
-## Profile
+`Python` `LLMs` `RAG` `Embeddings` `Vector search` `Backend APIs`
 
-**AI Solutions Architect & AI Engineer** with 4+ years of experience designing and shipping Generative AI systems for enterprise and independent clients across the UAE and US markets — spanning Voice AI platforms, multi-agent orchestration, RAG pipelines, and enterprise automation.
+### [Hospital Management System](https://ist.irisstar.tech/): IST Health
 
-Currently architecting **Call IQ**, a multi-tenant AI Voice Agent platform, alongside board-level strategic intelligence systems and cross-functional AI operations frameworks. Focused on translating frontier LLM capability into dependable, production-grade infrastructure.
+One patient record across outpatient, emergency, inpatient, nursing, theatre, laboratory, radiology, blood bank, pharmacy, billing and insurance. It includes role-based access, audit trails, signed-record controls, and English and Arabic support.
 
-<br/>
+`Clinical workflows` `RBAC` `Audit logging` `Billing` `Integrations`
 
-## Core Expertise
+### [Aviation Tele Triage](https://aviation.irisstar.tech/): clinical workflow platform
 
-<table width="100%">
-<tr>
-<td width="25%" valign="top">
+An aviation-focused tele-triage application on Google Cloud Run, with authenticated API workflows for governance, queue management, clinical handoff and incident handling, plus runtime configuration and security verification.
 
-**Generative AI**
-<sub>LLM application design, RAG architecture, prompt engineering, model fine-tuning</sub>
+`Google Cloud Run` `API integration` `Authentication` `Security validation`
 
-</td>
-<td width="25%" valign="top">
+### More projects
 
-**Multi-Agent Systems**
-<sub>Agentic workflows, tool-calling orchestration, shared-memory agent hierarchies</sub>
+| Project | What it is |
+| :-- | :-- |
+| **[Halla AI](https://hallaai.com/)** | Middle East-focused AI product initiative: product website engineering, product communication and implementation support |
+| **[GCO](https://globalconversationoperations.com/)** | Conversation-operations platform for chat operations and moderation: multi-role architecture, integrations, infrastructure, security and technical roadmap |
+| **MedLuxe Travels** | Medical-travel platform for exploring options and coordinating enquiries and lead journeys |
+| **Clean Beauty Room** | E-commerce platform for natural and organic beauty and personal-care products |
+| **Kith** | Engineering audit and migration planning for an Indian social platform |
+| **Brandora** | AI brand assistant and sales MVP: product scoping, solution architecture and workflow planning |
+| **AI Construction Monitoring** | Site-information capture, progress visibility, reporting and operational monitoring workflows |
 
-</td>
-<td width="25%" valign="top">
+## Experience
 
-**Voice AI**
-<sub>Real-time conversational pipelines, telephony integration, structured call analytics</sub>
+<details open>
+<summary><b>Senior Artificial Intelligence Engineer, Irisstar Technologies L.L.C-FZ</b><br/>Oct 2026 – Present, Dubai, UAE</summary>
 
-</td>
-<td width="25%" valign="top">
+- Design and implement AI-enabled application features and business-process automation, translating operational requirements into technical specifications, service components and delivery plans.
+- Develop LLM-powered functionality and integrate AI model services with Python backends, REST APIs and external platforms, with defined structured inputs, outputs and data flows.
+- Contribute to solution architecture and backend integration design, weighing maintainability, security, scalability and reliability.
+- Engineer prompts, context and orchestration logic, validate AI outputs, and improve system behaviour through iterative evaluation.
+- Work with stakeholders to gather requirements, prioritise implementation, document technical decisions and coordinate delivery.
 
-**Enterprise Automation**
-<sub>Workflow orchestration, CRM integration, cloud-native AI infrastructure</sub>
+</details>
 
-</td>
-</tr>
-</table>
+<details>
+<summary><b>Artificial Intelligence Engineer, Call IQ Labs</b><br/>Mar 2026 – Sep 2026, UAE / Remote</summary>
 
-<br/>
+- Architected and developed Call IQ, a multi-tenant AI voice receptionist platform for inbound calls, lead qualification, appointment booking and service-request intake.
+- Engineered real-time voice pipelines integrating telephony, WebSocket audio streaming, speech recognition, LLM-based dialogue management and text-to-speech.
+- Developed Python and FastAPI services, REST APIs and event-driven components for call sessions, tenant configuration, customer-data capture and business rules.
+- Implemented structured post-call extraction for caller details, service requirements, issue categories, priority and emergency indicators, transcripts and summaries, and integrated CRM workflows and human handoff.
+- Validated conversational flows, integrations, concurrency and handoff scenarios, and contributed dashboard functions for call history, recordings, transcripts and voice configuration.
 
-## Featured Systems
+</details>
 
-<br/>
+<details>
+<summary><b>Generative AI Applications Engineer, ISAN Data Systems Pvt. Ltd.</b><br/>Sep 2025 – Jan 2026, Bengaluru, India</summary>
 
-<table width="100%">
-<tr><td>
+- Integrated OpenAI and Microsoft Azure AI services into Python applications and enterprise workflows.
+- Implemented RAG and vector-search pipelines over enterprise knowledge sources, including document ingestion, embeddings, retrieval and response generation.
+- Built AI-assisted pipelines for content understanding, classification, information extraction and structured outputs, refining prompts and context strategies through testing.
 
-### Call IQ — Multi-Tenant AI Voice Agent Platform
-<sub>`FLAGSHIP`</sub>
+</details>
 
-Production voice AI system handling lead qualification, appointment booking, structured call summarization, and emergency detection across HVAC, real estate, and field-service verticals.
+<details>
+<summary><b>Associate Software Engineer, Rakuten India Enterprise Pvt. Ltd.</b><br/>Aug 2022 – Jul 2025, Bengaluru, India</summary>
 
-`OpenAI` `Claude` `Vapi` `Twilio` `ElevenLabs` `Python` `FastAPI`
+- Supported enterprise application environments and operational systems, contributing to service availability, application stability and production support.
+- Investigated application and environment incidents, performed root-cause analysis and coordinated technical resolution.
+- Developed Python scripts and operational automation, and used SQL, reporting and system-health checks to improve operational visibility.
+- Maintained incident records, technical documentation and operational procedures.
 
+</details>
 
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0A0E17','primaryTextColor':'#E5E7EB','primaryBorderColor':'#3B82F6','lineColor':'#3B82F6','tertiaryColor':'#05060A'}}}%%
-flowchart LR
-    A[Inbound Call] --> B[Twilio Telephony Layer]
-    B --> C[Vapi Voice Orchestration]
-    C --> D[Speech-to-Text]
-    D --> E["LLM Reasoning Engine
-    (OpenAI / Claude)"]
-    E --> F{Intent Classification}
-    F -->|Lead| G[Lead Qualification Agent]
-    F -->|Booking| H[Appointment Scheduler]
-    F -->|Emergency| I[Emergency Detection & Escalation]
-    F -->|Support| J[Issue Classification Agent]
-    G --> K[(Structured Data Store)]
-    H --> K
-    I --> K
-    J --> K
-    K --> L[Call Summarization Engine]
-    L --> M[ElevenLabs Text-to-Speech]
-    M --> N[Caller Response]
-    K --> O[CRM Integration Layer]
-    O --> P[(Multi-Tenant Analytics DB)]
-```
-
-</td></tr>
-</table>
+<details>
+<summary><b>IT Infrastructure & Automation Intern, COSS (with Prodevans / Red Hat)</b><br/>Jan 2022 – Jul 2022, Bengaluru, India</summary>
 
-<br/>
-
-<table width="100%">
-<tr><td>
-
-### AI Strategic Intelligence System
-Board-level AI decision support producing SWOT analysis, market opportunity evaluation, competitive intelligence, and structured strategic recommendations.
-
-`OpenAI` `Claude` `Multi-Agent Workflows`
-
-
-
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0A0E17','primaryTextColor':'#E5E7EB','primaryBorderColor':'#3B82F6','lineColor':'#3B82F6'}}}%%
-flowchart TD
-    A[(Business & Market Data)] --> B[Data Ingestion Layer]
-    B --> C[Market Analysis Agent]
-    B --> D[Competitive Intelligence Agent]
-    B --> E[SWOT Reasoning Agent]
-    B --> F[Opportunity Evaluation Agent]
-    C --> G[Strategic Reasoning Orchestrator]
-    D --> G
-    E --> G
-    F --> G
-    G --> H[Board-Level Decision Framework]
-    H --> I[Strategic Recommendations Engine]
-    I --> J[Executive Report Output]
-```
-
-</td></tr>
-</table>
-
-<br/>
-
-<table width="100%">
-<tr><td>
-
-### Business Operations AI Platform
-Multi-agent business operations system coordinating Sales, Marketing, Customer Service, HR, and Operations with unified executive reporting.
+- Created Python automation scripts for Linux administration and repetitive infrastructure-support tasks.
+- Worked with foundational AWS, Docker, Kubernetes and CI/CD concepts, troubleshooting and technical documentation.
 
-`OpenAI` `Multi-Agent Systems` `Workflow Automation`
+</details>
 
-
-
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0A0E17','primaryTextColor':'#E5E7EB','primaryBorderColor':'#3B82F6','lineColor':'#3B82F6'}}}%%
-flowchart TD
-    O[Central AI Orchestrator] --> S[Sales Agent]
-    O --> M[Marketing Agent]
-    O --> C[Customer Service Agent]
-    O --> H[HR Agent]
-    O --> P[Operations Agent]
-    S --> R[Unified Reporting Layer]
-    M --> R
-    C --> R
-    H --> R
-    P --> R
-    R --> E[Executive Reporting Dashboard]
-    O -.->|Shared Context & Memory| S
-    O -.->|Shared Context & Memory| M
-    O -.->|Shared Context & Memory| P
-```
-
-</td></tr>
-</table>
-
-<br/>
-
-<table width="100%">
-<tr><td>
-
-### RAG-Based Enterprise Search
-Semantic search and retrieval-augmented generation system for enterprise knowledge bases, with role-based access and grounded contextual Q&A.
-
-`RAG` `Vector Search` `Azure AI`
-
-
-
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0A0E17','primaryTextColor':'#E5E7EB','primaryBorderColor':'#3B82F6','lineColor':'#3B82F6'}}}%%
-flowchart LR
-    A[(Enterprise Documents)] --> B[Ingestion & Chunking]
-    B --> C[Embedding Generation]
-    C --> D[(Vector Database)]
-    E[User Query] --> F[Query Embedding]
-    F --> G[Semantic Retrieval]
-    D --> G
-    G --> H[Context-Aware LLM]
-    H --> I[Role-Based Access Filter]
-    I --> J[Grounded Answer]
-```
-
-</td></tr>
-</table>
-
-<br/>
-
-## Technology Stack
-
-<table width="100%">
-<tr>
-<td valign="top" width="16.6%"><strong>LLMs & AI</strong><br/><sub>OpenAI<br/>Claude<br/>Azure OpenAI<br/>LangChain<br/>LangGraph</sub></td>
-<td valign="top" width="16.6%"><strong>Voice AI</strong><br/><sub>Vapi<br/>Twilio<br/>ElevenLabs<br/>Speech-to-Text<br/>Text-to-Speech</sub></td>
-<td valign="top" width="16.6%"><strong>Backend</strong><br/><sub>Python<br/>FastAPI<br/>Flask<br/>REST APIs<br/>Webhooks</sub></td>
-<td valign="top" width="16.6%"><strong>Databases</strong><br/><sub>PostgreSQL<br/>MongoDB<br/>Redis<br/>Vector DBs<br/>MySQL</sub></td>
-<td valign="top" width="16.6%"><strong>Cloud & DevOps</strong><br/><sub>AWS<br/>Azure<br/>Docker<br/>Kubernetes<br/>GitHub Actions</sub></td>
-<td valign="top" width="16.6%"><strong>Tools</strong><br/><sub>Linux<br/>Git<br/>GitHub<br/>CI/CD<br/>Postman</sub></td>
-</tr>
-</table>
-
-<br/>
-
-## System Architecture
-
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0A0E17','primaryTextColor':'#E5E7EB','primaryBorderColor':'#3B82F6','lineColor':'#3B82F6'}}}%%
-flowchart LR
-    A[User / Client] --> B[Voice / Text Input]
-    B --> C[Speech-to-Text]
-    C --> D["LLM Reasoning
-    (OpenAI · Claude)"]
-    D --> E[(Memory — Redis · Vector DB)]
-    E --> F[Tools & Agents]
-    F --> G[APIs & Systems — CRM · DB]
-    G --> H[Automation & Action]
-    H --> I[Analytics & Insights]
-    I -.->|Continuous Learning| D
-```
-
-<br/>
-
-## GitHub Analytics
-
-<div align="center">
-
-
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedsohail7790&theme=react-dark&bg_color=05060A&color=3B82F6&line=3B82F6&point=E5E7EB&hide_border=true" />
-
-</div>
-
-<br/>
+## Technical skills
+
+<p>
+<img src="assets/tools/python.svg" height="28" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/fastapi.svg" height="28" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/openai.svg" height="28" alt="OpenAI" title="OpenAI" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/anthropic.svg" height="28" alt="Anthropic" title="Anthropic" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/twilio.svg" height="28" alt="Twilio" title="Twilio" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/deepgram.svg" height="28" alt="Deepgram" title="Deepgram" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/elevenlabs.svg" height="28" alt="ElevenLabs" title="ElevenLabs" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/react.svg" height="28" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/postgresql.svg" height="28" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/mongodb.svg" height="28" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/redis.svg" height="28" alt="Redis" title="Redis" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/docker.svg" height="28" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/kubernetes.svg" height="28" alt="Kubernetes" title="Kubernetes" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/googlecloud.svg" height="28" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/amazonwebservices.svg" height="28" alt="AWS" title="AWS" />&nbsp;&nbsp;&nbsp;
+<img src="assets/tools/terraform.svg" height="28" alt="Terraform" title="Terraform" />
+</p>
+
+| Area | Tools and practices |
+| :-- | :-- |
+| **LLMs and generative AI** | OpenAI, Anthropic Claude, Azure OpenAI, Microsoft Azure AI, prompt and context engineering, structured outputs, model evaluation, error analysis |
+| **Agents and orchestration** | Multi-agent systems, tool and function calling, workflow orchestration, task routing, decision support, human-in-the-loop approvals |
+| **RAG and documents** | Embeddings, vector databases, semantic retrieval, document ingestion, knowledge and information extraction, classification, validation |
+| **Voice and conversation** | Vapi, Twilio, Deepgram, ElevenLabs, speech to text, text to speech, WebSocket audio streaming, call routing |
+| **Backend and APIs** | Python, FastAPI, Flask, Java, JavaScript, Node.js, REST APIs, WebSockets, webhooks, event-driven services, CRM integrations |
+| **Frontend and data** | React.js, PostgreSQL, MySQL, MongoDB, Redis, SQL, data pipelines, analytics, dashboards |
+| **Cloud and DevOps** | Google Cloud, Cloud Run, AWS, Azure, Docker, Kubernetes, Linux, Git, Jenkins, GitHub Actions, Terraform, CloudFormation, Zabbix |
+| **Architecture and security** | Solution architecture, multi-tenant systems, RBAC, API security, security headers, CORS, CSP, audit logging, root-cause analysis, deployment validation |
+
+## Education and professional learning
+
+**B.Tech, Computer Science & Engineering**, Sharnbasva University, Kalaburagi, 2018 – 2022
+
+| Provider | Learning |
+| :-- | :-- |
+| **AWS** | Academy Graduate – Cloud Foundations; Cloud Practitioner Essentials; Foundations / Essentials of Prompt Engineering |
+| **Microsoft** | Microsoft Foundry – Generative AI Fundamentals; Azure AI learning modules |
+| **Google** | Introduction to Generative AI; Responsible AI |
+| **IBM** | Data Analysis Using Python; Deep Learning Essentials; Python for Data Science; Monitoring / Logging / Alerting |
+| **Cisco** | Networking Basics |
+
+**Languages:** English (full professional), Hindi (native / bilingual), Urdu (full professional), Kannada (limited working)
 
 ## Contact
 
-<div align="center">
-
-Open to contract engagements, technical advisory, and founding AI architect roles.
-
-<a href="https://www.linkedin.com/in/mohammed-sohail-000254201"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:md.sohail.8618@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-0A0E17?style=for-the-badge&logo=gmail&logoColor=3B82F6" /></a>
-
-<br/><br/>
-
-<sub>Bangalore, India · Remote-first · Available for UAE / US market engagements</sub>
-
-</div>
+To talk about AI engineering, voice systems or automation, email [md.sohail.8618@gmail.com](mailto:md.sohail.8618@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/mohammed-sohail-000254201).
