@@ -4,8 +4,9 @@ from html import escape
 here = os.path.dirname(os.path.abspath(__file__)); repo = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", ".."); S = json.load(open(os.path.join(here, "sizes.json")))
 MAIL, LI = "mailto:md.sohail.8618@gmail.com", "https://www.linkedin.com/in/mohammed-sohail-000254201"
 # (image, alt text, link, name other links jump to)
+# GitHub adds "user-content-" to names. Menu links need it too: without it they do nothing on the profile page.
 P = [
- ("hero-brand", "Mohammed Sohail"), ("hero-nav-0", "Work", "#selected-work"), ("hero-nav-1", "Architecture", "#system-architecture"), ("hero-nav-2", "Experience", "#work-experience"), ("hero-nav-3", "Skills", "#skill-set"),
+ ("hero-brand", "Mohammed Sohail"), ("hero-nav-0", "Work", "#user-content-selected-work"), ("hero-nav-1", "Architecture", "#user-content-system-architecture"), ("hero-nav-2", "Experience", "#user-content-work-experience"), ("hero-nav-3", "Skills", "#user-content-skill-set"),
  ("hero-text", "AI that answers, reasons and gets work done. I'm Mohammed Sohail, a Senior Artificial Intelligence Engineer in Dubai. I design and deliver voice agents, LLM applications and enterprise platforms."),
  ("hero-pad-l", ""), ("hero-linkedin", "Connect on LinkedIn", LI), ("hero-email", "Email me", MAIL), ("hero-pad-r", ""),
  ("hero-art", "The IST Health hospital dashboard, standing in a desert at dawn", "https://ist.irisstar.tech/"),
