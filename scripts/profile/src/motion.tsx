@@ -20,8 +20,8 @@ export const slide=(p:string,i:number,n:number,d:number,pan=0)=>{const T=n*d,s=(
 export const tab=(p:string,i:number,n:number,d:number)=>{const T=n*d;return tl(p+i,T,i?[[0,o(0)],[i*d-.12,o(0)],[i*d+.12,o(1)],[(i+1)*d-.12,o(1)],[Math.min(T,(i+1)*d+.12),o(0)],[T,o(0)]]:[[0,o(1)],[d-.12,o(1)],[d+.12,o(0)],[T-.12,o(0)],[T,o(1)]],'linear')};
 /** Scrolls through stops (in page pixels), holding at each. */
 export const scroll=(n:string,k:number,stops:number[],hold=2.6,move=1.25)=>{const P:Pt[]=[];let t=0;stops.forEach(y=>{const v=`transform:translateY(${(-y*k).toFixed(1)}px)`;P.push([t,v],[t+hold,v]);t+=hold+move});P.push([t,`transform:translateY(${(-stops[0]*k).toFixed(1)}px)`]);return tl(n,t,P,IO)};
-type LP={c?:string;pad?:number;hid?:any;rep?:boolean;className?:string;style?:React.CSSProperties;children?:any};
-export const L=({c='',pad=0,hid,rep,className,style,children}:LP)=><div data-l={c} data-pad={pad} data-hid={hid?1:undefined} data-rep={rep?1:undefined} className={cn(c,className)} style={style}>{children}</div>;
+type LP={c?:string;pad?:number;hid?:any;rep?:boolean;photo?:boolean;className?:string;style?:React.CSSProperties;children?:any};
+export const L=({c='',pad=0,hid,rep,photo,className,style,children}:LP)=><div data-l={c} data-pad={pad} data-hid={hid?1:undefined} data-rep={rep?1:undefined} data-photo={photo?1:undefined} className={cn(c,className)} style={style}>{children}</div>;
 export const Raw=({c='',src,hid,style}:{c?:string;src:string;hid?:any;style:React.CSSProperties})=><img data-l={c} data-raw={src} data-hid={hid?1:undefined} src={`./shot/${src}.webp`} className={cn('absolute block max-w-none',c)} style={style}/>;
 export const V=({w,h,x=0,y=0,children}:{w:number;h:number;x?:number;y?:number;children?:any})=><svg data-vec="1" width={w} height={h} viewBox={`0 0 ${w} ${h}`} className="pointer-events-none absolute" style={{left:x,top:y,overflow:'visible'}}>{children}</svg>;
 /** Size of an element after layout. */

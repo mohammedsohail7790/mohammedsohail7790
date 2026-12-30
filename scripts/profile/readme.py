@@ -9,13 +9,13 @@ P = [
  ("hero-brand", "Mohammed Sohail"), ("hero-nav-0", "Work", "#user-content-selected-work"), ("hero-nav-1", "Architecture", "#user-content-system-architecture"), ("hero-nav-2", "Experience", "#user-content-work-experience"), ("hero-nav-3", "Skills", "#user-content-skill-set"),
  ("hero-text", "Senior Artificial Intelligence Engineer. I design and deliver LLM applications, AI agents, voice automation, RAG pipelines and enterprise platforms, from solution architecture and Python backends to cloud deployment and security checks."),
  ("hero-linkedin", "Connect on LinkedIn", LI), ("hero-email", "Email me", MAIL), ("hero-pad-r", ""),
- ("hero-art", "A sample call, playing out: an AI voice agent answers, learns that a water heater is leaking, marks it as an emergency, books a visit for 4:30 PM and saves the record to the CRM.", None, None),
+ ("hero-art", "Seven live products passing by, each with its real screen: IST Health, Aviation Tele Triage, MedLuxe Travels, Global Conversation Operations, Klaros AI, Call IQ and Halla AI. A ribbon woven from their colours moves behind them.", None, None),
  ("facts", "Current role: Irisstar Technologies, Dubai, UAE. Live products: seven, all linked in the next section. Experience: five roles since 2022 in the UAE and India. Languages: English, Hindi, Urdu and Kannada."),
  ("strip", "Tools moving past: OpenAI, Anthropic, Python, FastAPI, Twilio, Deepgram, ElevenLabs, Azure, Google Cloud, AWS, PostgreSQL, Redis, Docker, Kubernetes, Terraform and React.js"),
- ("work-title", "Selected work. Live products, shown with their real screens. IST Health uses a sample hospital.", None, "selected-work"),
- ("call-iq", "Call IQ, AI voice receptionist: a multi-tenant platform that answers inbound calls, qualifies leads, books appointments and flags emergencies, then writes the result to the CRM. Visit calliqlabs.com", "https://calliqlabs.com/"),
+ ("work-title", "Selected work. Seven live products, each shown in its own colours. IST Health uses a sample hospital.", None, "selected-work"),
+ ("call-iq", "Call IQ, AI voice receptionist: a multi-tenant platform that answers inbound calls, qualifies leads, books appointments and flags emergencies, then writes the result to the CRM. A sample call plays: a water heater is leaking, the agent marks it as an emergency, books a visit for 4:30 PM and saves the record. Visit calliqlabs.com", "https://calliqlabs.com/"),
  ("ist", "IST Health, hospital management system: eleven departments work from one patient record, with audit trails, signed records, and English and Arabic. Visit ist.irisstar.tech", "https://ist.irisstar.tech/"),
- ("klaros", "Klaros AI, executive operating system: connects company knowledge, outside information and internal workflows. Visit meetklaros.com", "https://meetklaros.com/"),
+ ("klaros", "Klaros AI, executive operating system: connects company knowledge, outside information and internal workflows, so that decisions rest on evidence and pass through an approval. Visit meetklaros.com", "https://meetklaros.com/"),
  ("aviation", "Aviation Tele Triage: clinical triage for aviation on Google Cloud Run. Visit aviationtriage.irisstar.tech", "https://aviationtriage.irisstar.tech/"),
  ("gco", "Global Conversation Operations: chat operations and moderation. Visit globalconversationoperations.com", "https://globalconversationoperations.com/"),
  ("halla", "Halla AI: an AI product initiative for the Middle East. Visit hallaai.com", "https://hallaai.com/"),
@@ -33,7 +33,7 @@ P = [
  ("skills", "Skills in LLM applications, agents, RAG, voice AI, backend, data, cloud and security. The full list is in the text version below."),
  ("edu-title", "Education and learning"),
  ("edu", "B.Tech, Computer Science and Engineering, Sharnbasva University, Kalaburagi, 2018 to 2022. Professional learning with AWS, Microsoft, Google, IBM and Cisco. Languages: English, Hindi, Urdu and Kannada."),
- ("contact-text", "Get in touch. For AI engineering roles and projects, write to me by email or on LinkedIn."), ("contact-email", "Email md.sohail.8618@gmail.com", MAIL), ("contact-linkedin", "LinkedIn", LI), ("contact-pad", ""),
+ ("contact-text", "Get in touch. For AI engineering roles and projects, write to me by email or on LinkedIn."), ("contact-email", "Email md.sohail.8618@gmail.com", MAIL), ("contact-linkedin", "LinkedIn", LI), ("contact-pad", ""), ("contact-art", ""),
 ]
 PHONE = {"hero-linkedin": "62.2%", "hero-email": "37.55%"}  # leaves room for the desktop spacer
 pc = lambda w, full: f"{w / full * 100:.4f}".rstrip("0").rstrip(".") + "%"

@@ -3,7 +3,9 @@
 The images on the profile are made from the page in `src/`, built with React, Tailwind CSS, shadcn/ui and React Flow.
 Still pieces are exported as WebP. Moving pieces are exported as animated SVG files, which GitHub can play. People who ask their device for less motion see a still version.
 
-To change the profile, edit `src/hero.tsx` (opening), `src/work.tsx` (projects), `src/flows.tsx` (architecture diagrams) or `src/main.tsx` (experience, skills and the rest), then run:
+The page itself is black and white, with a ribbon made of the seven products' colours (`src/ribbon.tsx`). Each product keeps the colours, headline font and logo of its own website (`src/themes.tsx`), in its card and in its architecture diagram.
+
+To change the profile, edit `src/hero.tsx` (opening), `src/work.tsx` (products), `src/call.tsx` (the Call IQ sample call), `src/flows.tsx` (architecture diagrams) or `src/main.tsx` (experience, skills and the rest), then run:
 
 ```sh
 npm install
