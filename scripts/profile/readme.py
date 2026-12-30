@@ -1,17 +1,18 @@
 """Writes README.md from the image sizes in sizes.json. Run after build.mjs: python3 readme.py [repo folder]"""
 import json, os, sys
 from html import escape
-here = os.path.dirname(os.path.abspath(__file__)); repo = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", ".."); S = json.load(open(os.path.join(here, "sizes.json")))
+here = os.path.dirname(os.path.abspath(__file__)); repo = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", ".."); Z = json.load(open(os.path.join(here, "sizes.json"))); S, K = Z["rows"], Z["kinds"]  # sizes, and which pieces move
 MAIL, LI = "mailto:md.sohail.8618@gmail.com", "https://www.linkedin.com/in/mohammed-sohail-000254201"
 # (image, alt text, link, name other links jump to)
 # GitHub adds "user-content-" to names. Menu links need it too: without it they do nothing on the profile page.
 P = [
  ("hero-brand", "Mohammed Sohail"), ("hero-nav-0", "Work", "#user-content-selected-work"), ("hero-nav-1", "Architecture", "#user-content-system-architecture"), ("hero-nav-2", "Experience", "#user-content-work-experience"), ("hero-nav-3", "Skills", "#user-content-skill-set"),
- ("hero-text", "Senior Artificial Intelligence Engineer. I design and deliver LLM applications, AI agents, voice automation and enterprise platforms, from solution architecture to cloud deployment."),
+ ("hero-text", "Senior Artificial Intelligence Engineer. I design and deliver LLM applications, AI agents, voice automation, RAG pipelines and enterprise platforms, from solution architecture and Python backends to cloud deployment and security checks."),
  ("hero-linkedin", "Connect on LinkedIn", LI), ("hero-email", "Email me", MAIL), ("hero-pad-r", ""),
- ("hero-art", "Screens from three live products: IST Health, Call IQ and Klaros AI", None, None),
- ("facts", "Current role: Irisstar Technologies, Dubai, UAE. Focus: LLM apps, agents, RAG and voice AI. Experience: five roles since 2022 in the UAE and India. Languages: English, Hindi, Urdu and Kannada."),
- ("work-title", "Selected work. Live products I have worked on. The IST Health screens show a sample hospital.", None, "selected-work"),
+ ("hero-art", "A sample call, playing out: an AI voice agent answers, learns that a water heater is leaking, marks it as an emergency, books a visit for 4:30 PM and saves the record to the CRM.", None, None),
+ ("facts", "Current role: Irisstar Technologies, Dubai, UAE. Live products: seven, all linked in the next section. Experience: five roles since 2022 in the UAE and India. Languages: English, Hindi, Urdu and Kannada."),
+ ("strip", "Tools moving past: OpenAI, Anthropic, Python, FastAPI, Twilio, Deepgram, ElevenLabs, Azure, Google Cloud, AWS, PostgreSQL, Redis, Docker, Kubernetes, Terraform and React.js"),
+ ("work-title", "Selected work. Live products, shown with their real screens. IST Health uses a sample hospital.", None, "selected-work"),
  ("call-iq", "Call IQ, AI voice receptionist: a multi-tenant platform that answers inbound calls, qualifies leads, books appointments and flags emergencies, then writes the result to the CRM. Visit calliqlabs.com", "https://calliqlabs.com/"),
  ("ist", "IST Health, hospital management system: eleven departments work from one patient record, with audit trails, signed records, and English and Arabic. Visit ist.irisstar.tech", "https://ist.irisstar.tech/"),
  ("klaros", "Klaros AI, executive operating system: connects company knowledge, outside information and internal workflows. Visit meetklaros.com", "https://meetklaros.com/"),
@@ -38,8 +39,8 @@ PHONE = {"hero-linkedin": "62.2%", "hero-email": "37.55%"}  # leaves room for th
 pc = lambda w, full: f"{w / full * 100:.4f}".rstrip("0").rstrip(".") + "%"
 html, prev = "", None
 for name, alt, *rest in P:
-    link, mark = (rest + [None, None])[:2]; s = S[name]; d = f'<img src="assets/{name}.webp" width="{pc(s["desk"][0], 846)}" align="top" alt="{escape(alt, quote=True)}">'
-    ph = f'<source media="(max-width: 1150px)" srcset="assets/{name}-phone.webp" width="{PHONE.get(name) or pc(s["phone"][0], 340)}">' if "phone" in s else '<source media="(max-width: 1150px)" srcset="assets/blank.webp" width="0.1%">'
+    link, mark = (rest + [None, None])[:2]; s = S[name]; x = K[name]; d = f'<img src="assets/{name}.{x["desk"]}" width="{pc(s["desk"][0], 846)}" align="top" alt="{escape(alt, quote=True)}">'
+    ph = f'<source media="(max-width: 1150px)" srcset="assets/{name}-phone.{x["phone"]}" width="{PHONE.get(name) or pc(s["phone"][0], 340)}">' if "phone" in s else '<source media="(max-width: 1150px)" srcset="assets/blank.webp" width="0.1%">'
     i = f"<picture>{ph}{d}</picture>"; html += f'<a href="{link}">{i}</a>' if link else f'<a name="{mark}">{i}</a>' if mark else i
 missing = set(S) - {p[0] for p in P}; assert not missing, missing
 cv = open(os.path.join(repo, "scripts", "cv_text.md")).read().strip()

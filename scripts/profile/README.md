@@ -1,8 +1,9 @@
 # Profile page source
 
-The images on the profile are screenshots of the page in `src/`, built with React, Tailwind CSS, shadcn/ui and React Flow.
+The images on the profile are made from the page in `src/`, built with React, Tailwind CSS, shadcn/ui and React Flow.
+Still pieces are exported as WebP. Moving pieces are exported as animated SVG files, which GitHub can play. People who ask their device for less motion see a still version.
 
-To change the profile, edit `src/main.tsx` (text, projects, skills) or `src/flows.tsx` (architecture diagrams), then run:
+To change the profile, edit `src/hero.tsx` (opening), `src/work.tsx` (projects), `src/flows.tsx` (architecture diagrams) or `src/main.tsx` (experience, skills and the rest), then run:
 
 ```sh
 npm install
